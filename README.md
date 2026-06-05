@@ -1,3 +1,4 @@
 # TestWindowsFormsApp
 
-<img width="962" height="805" alt="image" src="https://github.com/user-attachments/assets/b11d6c30-7593-4a36-a9e2-23e94caeca03" />
+<img width="1919" height="1079" alt="스크린샷 2026-06-05 162013" src="https://github.com/user-attachments/assets/a2815077-821e-4ec9-9475-2a8746aae425" />
+
